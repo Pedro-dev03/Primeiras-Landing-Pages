@@ -637,18 +637,3 @@ details p {
         text-align: center;
     }
 }
-
-/* === INSTRUÇÕES DE PERSONALIZAÇÃO ===
-1. COMO TROCAR CORES:
-Vá na seção :root (linha 2 deste arquivo) e altere os códigos HEX.
---color-accent é o amarelo mostarda.
-
-2. COMO TROCAR O LINK DO BOTÃO DE COMPRA:
-No arquivo index.html, busque por href="#compra" (existem 2 botões assim) e também o botão principal dentro da seção de preço. Troque o "#" pelo link da sua plataforma de checkout.
-
-3. COMO ADICIONAR FOTO REAL:
-No arquivo index.html, busque pela div <div class="sobre-img-placeholder"> e substitua toda ela por uma tag <img src="sua-foto.jpg" alt="Foto da Cecília" class="sobre-img">. Depois adicione .sobre-img { width: 100%; max-width: 300px; border-radius: var(--radius-lg); object-fit: cover; } no CSS.
-
-4. COMO ADICIONAR O CNPJ:
-No arquivo index.html, desça até a seção RODAPÉ e substitua os underscores (_) pelo número do seu CNPJ.
-========================================= */
